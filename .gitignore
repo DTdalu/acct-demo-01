@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Excel data files (kept local — repo is public)
+*.xlsx
+*.xlsm
+*.xls
+
+# Local test artifacts
+_smoke_test.py
+_tmp_test/
